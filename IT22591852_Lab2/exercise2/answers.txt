@@ -1,0 +1,6 @@
+1. What happens when the number of hidden nodes increases?
+As we increase hidden units from 1 to around 20, accuracy steadily improves, because the model can capture more complex decision boundaries. Beyond a certain point (e.g., 2050), gains diminish.
+2. Explain the pattern of accuracy.
+• Very few units (1-2): Model underfits; it's too simple to separate classes.
+• Moderate units (3-5): Accuracy jumps as model learns non-linear patterns.
+• Many units (20-50): Model capacity grows; fits data very well but may risk overfitting. Gains taper off because the dataset is small and simple.
